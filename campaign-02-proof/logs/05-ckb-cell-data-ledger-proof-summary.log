@@ -1,0 +1,19 @@
+ckb-cell-data-ledger Campaign 2 - Data Ledger Audit Summary
+
+Repo: ckb-cell-data-ledger
+Account: StepBroPlease
+Network: OffCKB local devnet
+RPC: http://127.0.0.1:8114
+Tutorial: https://docs.nervos.org/docs/dapp/store-data-on-cell
+
+Ledger memo: StepBroPlease ledger memo: one CKB cell now records this data line for audit.
+Memo hex: 0x5374657042726f506c65617365206c6564676572206d656d6f3a206f6e6520434b422063656c6c206e6f77207265636f72647320746869732064617461206c696e6520666f722061756469742e
+
+Ledger tx: 0x0c5ae1e03f66b8835885ef2ae54f64044b846e25f6c46d6385846293bfb722bd
+Out point: 0x0c5ae1e03f66b8835885ef2ae54f64044b846e25f6c46d6385846293bfb722bd:0x0
+Status: committed
+Block: 0x22ad
+
+Live cell status: live
+Live cell capacity: 0x3368b4a00
+Decoded ledger memo: StepBroPlease ledger memo: one CKB cell now records this data line for audit.

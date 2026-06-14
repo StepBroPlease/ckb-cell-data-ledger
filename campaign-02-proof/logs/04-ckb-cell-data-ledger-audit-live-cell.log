@@ -1,0 +1,22 @@
+Ledger phase 3 - Audit the live cell record
+  audit check 1: pending
+  audit check 2: pending
+  audit check 3: pending
+  audit check 4: pending
+  audit check 5: pending
+  audit check 6: pending
+  audit check 7: pending
+  audit check 8: proposed
+  audit check 9: proposed
+  audit check 10: proposed
+  audit check 11: proposed
+  audit check 12: committed
+Committed block: 0x22ad
+Ledger out point: 0x0c5ae1e03f66b8835885ef2ae54f64044b846e25f6c46d6385846293bfb722bd:0x0
+Live cell status: live
+Live cell capacity: 0x3368b4a00
+On-chain memo hex: 0x5374657042726f506c65617365206c6564676572206d656d6f3a206f6e6520434b422063656c6c206e6f77207265636f72647320746869732064617461206c696e6520666f722061756469742e
+Decoded ledger memo: StepBroPlease ledger memo: one CKB cell now records this data line for audit.
+
+Saved data ledger proof: /home/core/Desktop/CKB/ckb-cell-data-ledger/campaign-02-proof/data-ledger-result.json
+Data ledger proof complete: encoded, posted, committed, audited, decoded.

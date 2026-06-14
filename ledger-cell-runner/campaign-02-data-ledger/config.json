@@ -1,0 +1,7 @@
+{
+  "account": "StepBroPlease",
+  "repo": "ckb-cell-data-ledger",
+  "message": "StepBroPlease ledger memo: one CKB cell now records this data line for audit.",
+  "proofPrefix": "ckb-cell-data-ledger",
+  "tutorialUrl": "https://docs.nervos.org/docs/dapp/store-data-on-cell"
+}
