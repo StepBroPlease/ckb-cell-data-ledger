@@ -1,0 +1,22 @@
++ npm run build
+
+> simple-lock@0.1.0 build
+> node scripts/build-all.js
+
+Building 1 contract(s): simple-lock
+
+ Building contract: simple-lock
+Building simple-lock from contracts/simple-lock/src/index.ts...
+   Bundling with esbuild with release settings...
+   Compiling to bytecode...
+   Contract 'simple-lock' built successfully!
+      JavaScript: dist/simple-lock.js
+      Bytecode: dist/simple-lock.bc
+ Successfully built: simple-lock with release version
+
+ All contracts built successfully!
++ sha256sum dist/simple-lock.bc
+b793445aaac30f80e8a9cd85d9fb23f128548e3f12c8d5c27cd67aa0bc7535eb  dist/simple-lock.bc
++ stat '--printf=bytecode_bytes=%s\n' dist/simple-lock.bc
+bytecode_bytes=29889
++ set +x

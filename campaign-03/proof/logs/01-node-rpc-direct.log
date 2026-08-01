@@ -1,0 +1,19 @@
++ offckb --version
+Secp256k1 bindings are not compiled. Pure JS implementation will be used.
+0.4.6
++ curl --silent --show-error --header 'content-type: application/json' --data '{"id":1,"jsonrpc":"2.0","method":"get_tip_header","params":[]}' http://127.0.0.1:28114
++ jq '.result | {number, hash, epoch, timestamp}'
+{
+  "number": "0x7044",
+  "hash": "0x3c18aadb53dd90e356806881ba209907a85124afcf709b7bd8294a9e4f7d26f5",
+  "epoch": "0x70802e4000010",
+  "timestamp": "0x19fbda321e8"
+}
++ curl --silent --show-error --header 'content-type: application/json' --data '{"id":1,"jsonrpc":"2.0","method":"get_blockchain_info","params":[]}' http://127.0.0.1:28114
++ jq '.result | {chain, median_time, is_initial_block_download}'
+{
+  "chain": "ckb_dev",
+  "median_time": "0x19fbda1c1fb",
+  "is_initial_block_download": false
+}
++ set +x

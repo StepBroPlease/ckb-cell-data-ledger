@@ -1,0 +1,54 @@
+{
+  "campaign": "Build on CKB: Campaign 03",
+  "account": "StepBroPlease",
+  "tutorial": "Build a Simple Lock",
+  "network": "OffCKB local devnet",
+  "rpcUrl": "http://127.0.0.1:28114",
+  "contract": {
+    "name": "simple-lock",
+    "design": "domain-separated hash lock with a 16-byte per-cell salt",
+    "domain": "CKB_SIMPLE_LOCK_V1",
+    "salt": "0x7374657062726f2d6c6f636b2d303031",
+    "commitment": "0x114916ac2b15512f3074126e3172e4abebd5723121abdd218e873bb0f737241d",
+    "codeHash": "0xb635dac53a92d68c2b2dfa32851f2b99674d61f151c04ee5246c462732b141c3",
+    "bytecodeSha256": "b793445aaac30f80e8a9cd85d9fb23f128548e3f12c8d5c27cd67aa0bc7535eb",
+    "deploymentTx": "0x6dcd1496e338795c437764ee03fba142ebb9fbb81bd38e7a71ff23075854b35e",
+    "deploymentStatus": "committed"
+  },
+  "deposit": {
+    "txHash": "0x521a422e7765c1707fcc91cb5d8e7711d8b4c00d790d54a3fd3a6f31f457ccaa",
+    "capacityCkb": "420",
+    "status": "committed",
+    "postUnlockCellStatus": "unknown"
+  },
+  "rejectedAttempt": {
+    "witness": "cells are balances, not state",
+    "exitCode": 11,
+    "observedInProductionFrontend": true,
+    "committedTransactionHash": null
+  },
+  "unlock": {
+    "txHash": "0xb5aa717049eb8c76ce76c22e199710ac9e65b61539074f288c67b203dfda530b",
+    "status": "committed",
+    "recipientAddress": "ckt1qzda0cr08m85hc8jlnfp3zer7xulejywt49kt2rr0vthywaa50xwsqvwg2cen8extgq8s5puft8vf40px3f599cytcyd8",
+    "recipientCapacityCkb": "130",
+    "changeCapacityCkb": "289.99999",
+    "feeCkb": "0.00001",
+    "recipientCellStatus": "live",
+    "changeCellStatus": "live"
+  },
+  "frontend": {
+    "name": "Simple Lock",
+    "productionUrl": "http://127.0.0.1:3000",
+    "httpStatus": 200,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "browserConsoleErrors": 0,
+    "mobileHorizontalOverflow": false
+  },
+  "verification": {
+    "offlineCheckCount": 49,
+    "allChecksPassed": true,
+    "checkedAt": "2026-08-01T17:15:02+03:00"
+  }
+}

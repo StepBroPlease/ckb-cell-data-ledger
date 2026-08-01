@@ -1,0 +1,39 @@
++ node scripts/live-proof.mjs
+{
+  "node": {
+    "rpc": "http://127.0.0.1:28114",
+    "tip": "0x7043"
+  },
+  "transactions": {
+    "deployment": {
+      "hash": "0x6dcd1496e338795c437764ee03fba142ebb9fbb81bd38e7a71ff23075854b35e",
+      "status": "committed"
+    },
+    "deposit": {
+      "hash": "0x521a422e7765c1707fcc91cb5d8e7711d8b4c00d790d54a3fd3a6f31f457ccaa",
+      "status": "committed"
+    },
+    "unlock": {
+      "hash": "0xb5aa717049eb8c76ce76c22e199710ac9e65b61539074f288c67b203dfda530b",
+      "status": "committed"
+    }
+  },
+  "cells": {
+    "deployedBytecode": {
+      "status": "live",
+      "dataHash": "0xb635dac53a92d68c2b2dfa32851f2b99674d61f151c04ee5246c462732b141c3"
+    },
+    "depositAfterUnlock": {
+      "status": "unknown"
+    },
+    "recipient": {
+      "status": "live",
+      "capacityCkb": "130"
+    },
+    "lockChange": {
+      "status": "live",
+      "capacityCkb": "289.99999"
+    }
+  }
+}
++ set +x

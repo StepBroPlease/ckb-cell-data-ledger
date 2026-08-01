@@ -1,0 +1,18 @@
++ node scripts/verify-proof.mjs
++ tail -15
+PASS change preserves salted lock
+PASS recipient data empty
+PASS change data empty
+PASS canonical preimage witness
+PASS transaction fee
+PASS spent deposit is unknown
+PASS spent deposit has no cell
+PASS recipient cell is live
+PASS recipient live capacity
+PASS recipient live lock
+PASS change cell is live
+PASS change live capacity
+PASS change live lock
+PASS raw proof excludes private key
+VERIFICATION passed: 49 checks
++ set +x

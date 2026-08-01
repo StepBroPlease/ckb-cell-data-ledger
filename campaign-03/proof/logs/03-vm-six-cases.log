@@ -1,0 +1,21 @@
++ npm run test:only -- --silent --verbose
+
+> simple-lock@0.1.0 test:only
+> jest tests/simple-lock.mock.test.ts --runInBand --silent --verbose
+
+(node:2868672) ExperimentalWarning: WASI is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS tests/simple-lock.mock.test.ts (16.34 s)
+  simple-lock contract
+    ✓ accepts the matching preimage and salt (1890 ms)
+    ✓ rejects a different preimage with exit code 11 (2975 ms)
+    ✓ rejects the same preimage under another salt (2263 ms)
+    ✓ rejects an empty witness with exit code 10 (2387 ms)
+    ✓ rejects malformed arguments with exit code 12 (2315 ms)
+    ✓ rejects oversized preimages with exit code 13 (2269 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       6 passed, 6 total
+Snapshots:   0 total
+Time:        16.42 s
++ set +x

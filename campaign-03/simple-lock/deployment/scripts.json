@@ -1,0 +1,21 @@
+{
+  "devnet": {
+    "simple-lock.bc": {
+      "codeHash": "0xb635dac53a92d68c2b2dfa32851f2b99674d61f151c04ee5246c462732b141c3",
+      "hashType": "data2",
+      "cellDeps": [
+        {
+          "cellDep": {
+            "outPoint": {
+              "txHash": "0x6dcd1496e338795c437764ee03fba142ebb9fbb81bd38e7a71ff23075854b35e",
+              "index": 0
+            },
+            "depType": "code"
+          }
+        }
+      ]
+    }
+  },
+  "testnet": {},
+  "mainnet": {}
+}
