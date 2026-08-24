@@ -23,3 +23,20 @@ reads its live capacity, and submits rejected or valid witnesses.
 
 - [Campaign package](campaign-03/README.md)
 - [Implementation](campaign-03/simple-lock/README.md)
+
+## Campaign 04 - Create a Digital Object (DOB)
+
+The official "Create a DOB" tutorial is implemented using the Spore protocol to
+convert an image into an immutable on-chain digital object. The dApp stores
+the image fully on-chain and renders it back in the browser.
+
+- [Campaign README](campaign-04/README.md)
+- [Proof of completion](campaign-04/proof/README.md)
+- [Reflection](campaign-04/reflection.md)
+
+**Testnet Transaction Proof:**
+- Tx Hash: `0x25f69df40a688bf3a5d1307a161238c50f975d0f9bb7d22918a586ee65b4c2ec`
+- Block: `0x1529f2d` (Committed ✅)
+- Spore ID: `0xc1687af8b27a3225dd282baef9f778a71f9ddc3bd89b5e0bfb34129c66105506`
+- Network: CKB Testnet
+- Content: image/png (fully on-chain)
