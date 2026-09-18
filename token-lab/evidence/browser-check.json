@@ -1,0 +1,20 @@
+{
+  "capturedAt": "2026-09-17T03:56:43.874Z",
+  "url": "http://127.0.0.1:1241/page.html",
+  "title": "Token Lab · xUDT on OffCKB",
+  "size": "1440 x 1180",
+  "interaction": [
+    "Read wallet",
+    "Find token cells"
+  ],
+  "queryHash": "0xa995334206180c5a79225e5178370e4465af7e88a2ca7a8d07d9253324304871",
+  "liveUnits": [
+    "317",
+    "1020"
+  ],
+  "exceptions": [],
+  "screenshots": [
+    "shots/lab-ready.png",
+    "shots/lab-holders.png"
+  ]
+}

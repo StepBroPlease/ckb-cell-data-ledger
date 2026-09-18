@@ -40,3 +40,14 @@ the image fully on-chain and renders it back in the browser.
 - Spore ID: `0xc1687af8b27a3225dd282baef9f778a71f9ddc3bd89b5e0bfb34129c66105506`
 - Network: CKB Testnet
 - Content: image/png (fully on-chain)
+
+## Campaign 05 - Create a Fungible Token
+
+[Token Lab](token-lab/README.md) implements the official xUDT tutorial on a local
+OffCKB devnet: mint `1337` units, query by issuer Lock Script Hash, and transfer
+`317` units to another account while returning `1020` units of token change.
+
+- [App and reproduction instructions](token-lab/README.md)
+- [Recorded transactions and fresh browser screenshots](token-lab/evidence/README.md)
+
+These are local devnet transactions, not public Testnet or Mainnet transactions.
