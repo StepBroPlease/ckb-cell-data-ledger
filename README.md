@@ -51,3 +51,10 @@ OffCKB devnet: mint `1337` units, query by issuer Lock Script Hash, and transfer
 - [Recorded transactions and fresh browser screenshots](token-lab/evidence/README.md)
 
 These are local devnet transactions, not public Testnet or Mainnet transactions.
+
+## Campaign 06 - Fiber Browser Node and Payment
+
+[Campaign 06](campaign-06/README.md) covers running a Fiber WASM node in the
+browser, connecting to a public peer, and sending a payment through a Testnet
+channel. Includes tutorial steps and screenshots showing a successful 1 CKB
+payment with the local channel balance changing from 400 to 399 CKB.
